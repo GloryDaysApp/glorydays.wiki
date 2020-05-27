@@ -9,6 +9,6 @@
 
 ### [6. Feedback 22 mei](https://github.com/GloryDaysApp/glorydays/wiki/Feedback-22-mei)
 
-### [7. Digitaal prototype 1.1 ]()
+### [7. Digitaal prototype 1.1 ](https://github.com/GloryDaysApp/glorydays/wiki/Digitaal-prototype-1.1)
 
 ### [8. Git cheatsheet](https://github.com/GloryDaysApp/glorydays/wiki/GIT)
