@@ -1,0 +1,43 @@
+**Git:**
+- Create new branch:
+   - [PROJECT] git checkout -b label_ticketNr_branch_name
+- Switch to branch:
+   - [PROJECT] git checkout label_ticketNr_branch_name
+- Delete branch: 
+   - Make sure you are in another branch then the branch you want to delete.
+   - [PROJECT] git branch -d label_ticketNr_branch_name
+- Update from remote repository:
+   - [PROJECT] git pull remote label_ticketNr_branch_name
+- Merge branch into active branch:
+   - [PROJECT] git merge label_ticketNr_branch_name
+- Check status:
+   - [PROJECT] git status
+- Commit:
+   - [PROJECT] git status
+   - [PROJECT] git diff file_name
+   - [PROJECT] git add file_name
+   - [PROJECT] git status
+   - [PROJECT] git commit -m “#ticket-nr - name: message”
+   - [PROJECT] git status
+   - [PROJECT] git push remote label_ticketNr_branch_name
+   - Click on generated link to create merge request (MR)
+- Fetch:
+   - [PROJECT] git fetch
+   Or:
+   - [PROJECT] git fetch remote
+- Unstage all changes that have been added to staging area:
+   - [PROJECT] git reset .
+   Or:
+   - [PROJECT] git reset HEAD
+- Undo most recent commit:
+   - [PROJECT] git reset HEAD~1
+- Change git user:
+   - Local: (make sure you’re in local project directory)
+       - git config user.name “github-username”
+       - git config user.email github-email-address  
+   - Global:
+       - git config --global user.name “github-username”
+       - git config --global user.email github-email-address
+   - See changes:
+       - [LOCAL] git config --edit
+       - [GLOBAL] git config --global --edit
