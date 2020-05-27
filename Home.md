@@ -12,14 +12,14 @@ In het eindproject doorloop je een iteratief proces. Elke week bespreek je met j
 
 ## Overzicht Wiki
 
-### [1. Home](https://github.com/GloryDaysApp/glory-days/wiki)
+### [1. Home](https://github.com/GloryDaysApp/glorydays/wiki)
 
-### [2. Debriefing](https://github.com/marissaverdonck/glory-days/wiki/Debriefing)
-### [3. Desk research](https://github.com/marissaverdonck/glory-days/wiki/Onderzoek)
+### [2. Debriefing](https://github.com/GloryDaysApp/glorydays/wiki/Debriefing)
+### [3. Desk research](https://github.com/GloryDaysApp/glorydays/wiki/Onderzoek)
 
-### [4. Schetsen](https://github.com/marissaverdonck/glory-days/wiki/Schetsen)
+### [4. Schetsen](https://github.com/GloryDaysApp/glorydays/wiki/Schetsen)
 
-### [5. Digitaal prototype 1.0](https://github.com/marissaverdonck/glory-days/wiki/Digitaal-prototype)
+### [5. Digitaal prototype 1.0](https://github.com/GloryDaysApp/glorydays/wiki/Digitaal-prototype)
 
 ### [6. Feedback 22 mei](https://github.com/marissaverdonck/glory-days/wiki/Feedback-22-mei)
 
