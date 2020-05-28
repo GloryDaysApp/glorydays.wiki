@@ -1,4 +1,10 @@
-# ESLint
+# Linters
+
+Door gebruik te maken van linters zorgen wij ervoor dat al onze code regels die we hebben afgesproken automatisch worden gecontroleerd tijdens het coderen met het commando `npm run dev:watch`.
+
+Hieronder is te lezen welke linters wij hebben gebruikt en wat de regels zijn die wij opgesteld hebben.
+
+## ESLint
 
 [ESLint](https://eslint.org/) gebruiken wij in dit project om ervoor te zorgen dat onze code consistent blijft. Hiervoor hebben wij de volgende regels opgesteld:
 
@@ -80,7 +86,7 @@ function search (param) {
 ```
 </details>
 
-# Stylelint
+## Stylelint
 
 Om onze SCSS code consistent te houden hebben we ervoor gekozen om ook hiervoor gebruik te maken van een linter. De linter die wij hebben gekozen is: [Stylelint](https://github.com/stylelint/stylelint).  Wij hebben voor deze linter gekozen omdat hij overzichtelijker en makkelijker te configureren is voor SCSS dan bijv. [Prettier](https://prettier.io/) of ESLint.
 
