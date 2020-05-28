@@ -82,7 +82,7 @@ function search (param) {
 
 # Stylelint
 
-Om onze SCSS code consistent te houden hebben we ervoor gekozen om ook hiervoor gebruik te maken van een linter. De linter die wij hebben gekozen is: [Stylelint](https://github.com/stylelint/stylelint).  Wij hebben voor deze linter gekozen omdat hij overzichtelijker en makkelijker te configureren is dan bijv. [Prettier](https://prettier.io/).
+Om onze SCSS code consistent te houden hebben we ervoor gekozen om ook hiervoor gebruik te maken van een linter. De linter die wij hebben gekozen is: [Stylelint](https://github.com/stylelint/stylelint).  Wij hebben voor deze linter gekozen omdat hij overzichtelijker en makkelijker te configureren is voor SCSS dan bijv. [Prettier](https://prettier.io/) of ESLint.
 
 Hiervoor hebben we voornamelijk de regels die in de [stylelint-config-sass-guidelines](https://github.com/bjankord/stylelint-config-sass-guidelines/wiki/Lint-Rule-Comparison) zijn opgesteld aangehouden. De belangrijkste regels hieruit zijn:
 
