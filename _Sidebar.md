@@ -12,3 +12,5 @@
 ### [7. Digitaal prototype 1.1 ](https://github.com/GloryDaysApp/glorydays/wiki/Digitaal-prototype-1.1)
 
 ### [8. Git cheatsheet](https://github.com/GloryDaysApp/glorydays/wiki/GIT)
+
+### [9. Linters](https://github.com/GloryDaysApp/glorydays/wiki/Linters)
