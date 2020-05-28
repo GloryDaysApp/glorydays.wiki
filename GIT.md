@@ -1,3 +1,4 @@
+[Cheatsheet](https://github.github.com/training-kit/downloads/github-git-cheat-sheet.pdf)
 **Git:**
 - Create new branch:
     - [PROJECT] git checkout -b <branch_name>
