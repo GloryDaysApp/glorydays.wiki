@@ -13,4 +13,4 @@
 
 ### [8. Git cheatsheet](https://github.com/GloryDaysApp/glorydays/wiki/GIT)
 
-### [9. Linters](https://github.com/GloryDaysApp/glorydays/wiki/Linters)
+### [9. Code Regels](https://github.com/GloryDaysApp/glorydays/wiki/Code-Regels)
