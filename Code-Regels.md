@@ -23,7 +23,9 @@ Voor bestanden hebben wij afgesproken om **alleen kleine letters te gebruiken en
 
 ## SCSS bestanden
 
-Voor alle SCSS bestanden wordt **dezelfde werkwijze toegepast als bij de bestanden alleen zal een bestand beginnen met een underscore `_`**. Bijvoorbeeld: `_file-name.scss`. _Met uitzondering van `index.scss` waar alle SCSS bestanden in geïmporteerd worden._
+Voor alle SCSS bestanden wordt **dezelfde werkwijze toegepast als bij de bestanden alleen zal een bestand beginnen met een underscore `_`**. Bijvoorbeeld: `_file-name.scss`. 
+
+_Met uitzondering van `index.scss` waar alle SCSS bestanden in geïmporteerd worden._
 
 ## Classes en id's
 
