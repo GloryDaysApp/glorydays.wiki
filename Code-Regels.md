@@ -2,7 +2,7 @@
 
 In dit document zijn alle regels die wij hebben opgesteld om alle code zo consistent mogelijk te houden te lezen.
 
-# Inhoudsopgave
+## Inhoudsopgave
 
 * [Naamgevingen](#Naamgevingen)
   * [Bestanden](#Bestanden)
@@ -14,11 +14,11 @@ In dit document zijn alle regels die wij hebben opgesteld om alle code zo consis
   * [ESLint](#ESLint)
   * [Stylelint](#Stylelint)
 
-# Naamgevingen
+## Naamgevingen
 
 Om alle code consistent te houden hebben we ook regels opgesteld voor naamgevingen. Denk hierbij aan bestanden, SCSS files, CSS classes en id's, JavaScript (JS) code en Git branches. Ook houden wij alle code Engels-talig om het toegankelijk te houden voor iedereen.
 
-## Bestanden
+### Bestanden
 
 Voor bestanden hebben wij afgesproken om **alleen kleine letters te gebruiken en spaties te vervangen door een underscore `_`**. 
 
@@ -26,7 +26,7 @@ Bijvoorbeeld: `file_name.js`, `file_name.png`.
 
 _Met uitzondering van `ejs` betanden in verband met de leesbaarheid van de URL's. Deze worden op de volgende manier geschreven: `file-name.ejs`._
 
-## SCSS bestanden
+### SCSS bestanden
 
 Voor alle SCSS bestanden wordt **dezelfde werkwijze toegepast als bij de bestanden alleen zal een bestand ook beginnen met een underscore `_`**. 
 
@@ -34,7 +34,7 @@ Bijvoorbeeld: `_file_name.scss`.
 
 _Met uitzondering van `index.scss` waar alle SCSS bestanden in geïmporteerd worden._
 
-## Classes en id's
+### Classes en id's
 
 Voor alle classes en id's houden wij de **[BEM](http://getbem.com/introduction/) methode** aan. Dit houd in dat we alle classes en id's op de volgende manier schrijven: `block--modifier-value`.
 
@@ -75,25 +75,25 @@ CSS:
 ```
 </details>
 
-## JavaScript
+### JavaScript
 
 Bij het maken van JavaScript (JS) variabelen, functies en methodes passen wij **camelCasing** toe. 
 
 Voorbeeld: `functionName`.
 
-## Git branches
+### Git branches
 
 Voor Git branches hebben wij afgesproken dit als volgt te noteren: `eerste3LettersVanIssueLabel_labelNummer_naam`. Waarbij bij de naam alle spaties ook underscores `_` zijn. Daarnaast passen we ook hier Engels toe. 
 
 Voorbeeld: `dev_01_branch_name`.
 
-# Linters
+## Linters
 
 Door gebruik te maken van linters zorgen wij ervoor dat al onze code regels die we hebben afgesproken automatisch worden gecontroleerd tijdens het coderen met het commando `npm run dev:watch`.
 
 Hieronder is te lezen welke linters wij hebben gebruikt en wat de regels zijn die wij opgesteld hebben.
 
-## ESLint
+### ESLint
 
 [ESLint](https://eslint.org/) gebruiken wij in dit project om ervoor te zorgen dat onze code consistent blijft. Hiervoor hebben wij de volgende regels opgesteld:
 
@@ -177,7 +177,7 @@ function search (param) {
 ```
 </details>
 
-## Stylelint
+### Stylelint
 
 Om onze SCSS code consistent te houden hebben we ervoor gekozen om ook hiervoor gebruik te maken van een linter. De linter die wij hebben gekozen is: [Stylelint](https://github.com/stylelint/stylelint).  Wij hebben voor deze linter gekozen omdat hij overzichtelijker en makkelijker te configureren is voor SCSS dan bijv. [Prettier](https://prettier.io/) of ESLint.
 
