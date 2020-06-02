@@ -1,6 +1,9 @@
 # Code regels
 
+In dit document zijn alle regels die wij hebben opgesteld om alle code zo consistent mogelijk te houden te lezen.
+
 # Inhoudsopgave
+
 * [Naamgevingen](#Naamgevingen)
   * [Bestanden](#Bestanden)
   * [SCSS bestanden](#SCSS-bestanden)
