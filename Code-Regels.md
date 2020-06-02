@@ -1,6 +1,18 @@
+# Code regels
+
+# Inhoudsopgave
+* [Naamgevingen](#Naamgevingen)
+  * [Bestanden](#Bestanden)
+  * [SCSS bestanden](#SCSS-bestanden)
+  * [Classes en id's](#Classes-en-id's)
+  * [JavaScript](#JavaScript)
+* [Linters](#Linters)
+  * [ESLint](#ESLint)
+  * [Stylelint](#Stylelint)
+
 # Naamgevingen
 
-Om alle code consistent te houden hebben we ook regels opgesteld voor naamgevingen. Denk hierbij aan bestanden, SCSS files, CSS classes en id's en JS code. Ook houden wij alle code Engels-talig om het toegankelijk te houden voor iedereen.
+Om alle code consistent te houden hebben we ook regels opgesteld voor naamgevingen. Denk hierbij aan bestanden, SCSS files, CSS classes en id's en JavaScript (JS) code. Ook houden wij alle code Engels-talig om het toegankelijk te houden voor iedereen.
 
 ## Bestanden
 
@@ -51,9 +63,9 @@ CSS:
 ```
 </details>
 
-## JavaScript (JS)
+## JavaScript
 
-Bij het maken van JS variabelen, functies en methodes passen wij **camelCasing** toe. Voorbeeld: `functionName`.
+Bij het maken van JavaScript (JS) variabelen, functies en methodes passen wij **camelCasing** toe. Voorbeeld: `functionName`.
 
 # Linters
 
@@ -75,7 +87,7 @@ Deze zijn allemaal verwerkt in een config file:
 <details>
   <summary>.eslintrc.json</summary>
 
-```
+```json
 {
     "env": {
         "browser": true,
@@ -112,7 +124,9 @@ Deze zijn allemaal verwerkt in een config file:
             "error",
             "always"
         ],
-        "no-undef": "off"
+        "no-undef": "off",
+        "no-unused-vars": "off",
+        "no-useless-escape": "off"
     }
 }
 ``` 
@@ -126,7 +140,7 @@ Naast de regels die vastgelegd zijn via ESLint, hebben wij ook nog een paar mond
 <details>
   <summary>Voorbeeld callback functie</summary>
 
-```
+```js
 app.get('/spotifylogin', (req, res) => {
     ...
 });
@@ -136,7 +150,7 @@ app.get('/spotifylogin', (req, res) => {
 <details>
   <summary>Voorbeeld gewone functie</summary>
 
-```
+```js
 function search (param) {
     console.log('joe');
 }
@@ -158,7 +172,7 @@ Verder hebben wij zelf nog de regel toegevoegd dat er gewerkt moet worden met 4 
 <details>
   <summary>.stylelintrc.json</summary>
 
-```
+```json
 {
     "extends": "stylelint-config-sass-guidelines",
     "rules": {
