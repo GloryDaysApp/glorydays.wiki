@@ -4,7 +4,7 @@
 * [Naamgevingen](#Naamgevingen)
   * [Bestanden](#Bestanden)
   * [SCSS bestanden](#SCSS-bestanden)
-  * [Classes en id's](#Classes-en-id's)
+  * [Classes en id's](#Classes-en-ids)
   * [JavaScript](#JavaScript)
 * [Linters](#Linters)
   * [ESLint](#ESLint)
