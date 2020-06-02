@@ -12,6 +12,7 @@ In dit document zijn alle regels die wij hebben opgesteld om alle code zo consis
 * [Linters](#Linters)
   * [ESLint](#ESLint)
   * [Stylelint](#Stylelint)
+  * [Git branches](#Git-branches)
 
 # Naamgevingen
 
