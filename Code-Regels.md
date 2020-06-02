@@ -1,3 +1,60 @@
+# Naamgevingen
+
+Om alle code consistent te houden hebben we ook regels opgesteld voor naamgevingen. Denk hierbij aan bestanden, SCSS files, CSS classes en id's en JS code. Ook houden wij alle code Engels-talig om het toegankelijk te houden voor iedereen.
+
+## Bestanden
+
+Voor bestanden hebben wij afgesproken om **alleen kleine letters te gebruiken en spaties te vervangen door een streepje `-`**. Bijvoorbeeld: `file-name.ejs`, `file-name.js`, `file-name.png`.
+
+## SCSS bestanden
+
+Voor alle SCSS bestanden wordt **dezelfde werkwijze toegepast als bij de bestanden alleen zal een bestand beginnen met een underscore `_`**. Bijvoorbeeld: `_file-name.scss`. _Met uitzondering van `index.scss` waar alle SCSS bestanden in geïmporteerd worden._
+
+## Classes en id's
+
+Voor alle classes en id's houden wij de **[BEM](http://getbem.com/introduction/) methode** aan. Dit houd in dat we alle classes en id's op de volgende manier schrijven: `block--modifier-value`.
+
+<details>
+  <summary>BEM voorbeeld</summary>
+
+HTML:
+```html
+<button class="button">
+	Normal button
+</button>
+<button class="button button--state-success">
+	Success button
+</button>
+<button class="button button--state-danger">
+	Danger button
+</button>
+```
+
+CSS:
+```css
+.button {
+	display: inline-block;
+	border-radius: 3px;
+	padding: 7px 12px;
+	border: 1px solid #D5D5D5;
+	background-image: linear-gradient(#EEE, #DDD);
+	font: 700 13px/18px Helvetica, arial;
+}
+.button--state-success {
+	color: #FFF;
+	background: #569E3D linear-gradient(#79D858, #569E3D) repeat-x;
+	border-color: #4A993E;
+}
+.button--state-danger {
+	color: #900;
+}
+```
+</details>
+
+## JavaScript (JS)
+
+Bij het maken van JS variabelen, functies en methodes passen wij **camelCasing** toe. Voorbeeld: `functionName`.
+
 # Linters
 
 Door gebruik te maken van linters zorgen wij ervoor dat al onze code regels die we hebben afgesproken automatisch worden gecontroleerd tijdens het coderen met het commando `npm run dev:watch`.
