@@ -9,10 +9,10 @@ In dit document zijn alle regels die wij hebben opgesteld om alle code zo consis
   * [SCSS bestanden](#SCSS-bestanden)
   * [Classes en id's](#Classes-en-ids)
   * [JavaScript](#JavaScript)
+  * [Git branches](#Git-branches)
 * [Linters](#Linters)
   * [ESLint](#ESLint)
   * [Stylelint](#Stylelint)
-  * [Git branches](#Git-branches)
 
 # Naamgevingen
 
