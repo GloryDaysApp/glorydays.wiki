@@ -15,15 +15,21 @@ In dit document zijn alle regels die wij hebben opgesteld om alle code zo consis
 
 # Naamgevingen
 
-Om alle code consistent te houden hebben we ook regels opgesteld voor naamgevingen. Denk hierbij aan bestanden, SCSS files, CSS classes en id's en JavaScript (JS) code. Ook houden wij alle code Engels-talig om het toegankelijk te houden voor iedereen.
+Om alle code consistent te houden hebben we ook regels opgesteld voor naamgevingen. Denk hierbij aan bestanden, SCSS files, CSS classes en id's, JavaScript (JS) code en Git branches. Ook houden wij alle code Engels-talig om het toegankelijk te houden voor iedereen.
 
 ## Bestanden
 
-Voor bestanden hebben wij afgesproken om **alleen kleine letters te gebruiken en spaties te vervangen door een streepje `-`**. Bijvoorbeeld: `file-name.ejs`, `file-name.js`, `file-name.png`.
+Voor bestanden hebben wij afgesproken om **alleen kleine letters te gebruiken en spaties te vervangen door een underscore `_`**. 
+
+Bijvoorbeeld: `file_name.js`, `file_name.png`. 
+
+_Met uitzondering van `ejs` betanden in verband met de leesbaarheid van de URL's. Deze worden op de volgende manier geschreven: `file-name.ejs`._
 
 ## SCSS bestanden
 
-Voor alle SCSS bestanden wordt **dezelfde werkwijze toegepast als bij de bestanden alleen zal een bestand beginnen met een underscore `_`**. Bijvoorbeeld: `_file-name.scss`. 
+Voor alle SCSS bestanden wordt **dezelfde werkwijze toegepast als bij de bestanden alleen zal een bestand ook beginnen met een underscore `_`**. 
+
+Bijvoorbeeld: `_file_name.scss`.
 
 _Met uitzondering van `index.scss` waar alle SCSS bestanden in geïmporteerd worden._
 
@@ -70,7 +76,15 @@ CSS:
 
 ## JavaScript
 
-Bij het maken van JavaScript (JS) variabelen, functies en methodes passen wij **camelCasing** toe. Voorbeeld: `functionName`.
+Bij het maken van JavaScript (JS) variabelen, functies en methodes passen wij **camelCasing** toe. 
+
+Voorbeeld: `functionName`.
+
+## Git branches
+
+Voor Git branches hebben wij afgesproken dit als volgt te noteren: `eerste3LettersVanIssueLabel_labelNummer_naam`. Waarbij bij de naam alle spaties ook underscores `_` zijn. Daarnaast passen we ook hier Engels toe. 
+
+Voorbeeld: `dev_01_branch_name`.
 
 # Linters
 
