@@ -14,3 +14,5 @@
 ### [8. Git cheatsheet](https://github.com/GloryDaysApp/glorydays/wiki/GIT)
 
 ### [9. Code Regels](https://github.com/GloryDaysApp/glorydays/wiki/Code-Regels)
+
+### [10. Git Guide voor Terminal](https://github.com/GloryDaysApp/glorydays/wiki/How-To-Work-With-Git-Using-The-Terminal)
