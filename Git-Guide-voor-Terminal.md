@@ -1,3 +1,5 @@
+# How To Work With Git Using The Terminal 
+
 In this article we will discuss how you can work with Git using your terminal.
 
 # Table of Contents
