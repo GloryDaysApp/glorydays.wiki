@@ -183,9 +183,11 @@ Om onze SCSS code consistent te houden hebben we ervoor gekozen om ook hiervoor 
 
 Hiervoor hebben we voornamelijk de regels die in de [stylelint-config-sass-guidelines](https://github.com/bjankord/stylelint-config-sass-guidelines/wiki/Lint-Rule-Comparison) zijn opgesteld aangehouden. De belangrijkste regels hieruit zijn:
 
-1. een SCSS bestand eindigt altijd met een nieuwe regel
-2. properties staan in een block op alfabetische volgorde
-3. bij het schrijven met decimale getallen die beginnen met een 0, kan deze weggelaten worden (dus `.5em` in plaats van `0.5em`)
+1. een SCSS bestand eindigt altijd met een nieuwe regel.
+2. bij het schrijven met decimale getallen die beginnen met een 0, kan deze weggelaten worden (bijv. `.5em` ipv `0.5em`).
+3. Hex kleuren worden met hoofdletters geschreven (bijv. `#8BD5D5` ipv `#8bd5d5`).
+4. Bij korte notaties van properties mogen geen waardes onnodig dubbel staan (bijv. `1em auto 0` ipv `1em auto 0 auto`).
+
 
 Verder hebben wij zelf nog de regel toegevoegd dat er gewerkt moet worden met 4 indents (tab).
 
@@ -196,7 +198,10 @@ Verder hebben wij zelf nog de regel toegevoegd dat er gewerkt moet worden met 4 
 {
     "extends": "stylelint-config-sass-guidelines",
     "rules": {
-        "indentation": 4
+        "indentation": 4,
+        "max-nesting-depth": null,
+        "selector-max-compound-selectors": null,
+        "order/properties-alphabetical-order": null
     }
 }
 ```
