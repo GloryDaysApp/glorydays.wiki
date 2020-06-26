@@ -16,3 +16,5 @@
 ### [9. Code Regels](https://github.com/GloryDaysApp/glorydays/wiki/Code-Regels)
 
 ### [10. Git Guide voor Terminal](https://github.com/GloryDaysApp/glorydays/wiki/Git-Guide-voor-Terminal)
+
+### [11. MoSCoW](https://github.com/GloryDaysApp/glorydays/wiki/MoSCoW)
